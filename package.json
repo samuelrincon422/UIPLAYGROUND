@@ -1,0 +1,26 @@
+{
+  "name": "ui-testing-playground-bdd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:e2e": "playwright test -c playwright.config.ts",
+    "test:e2e:headed": "playwright test -c playwright.config.ts --headed",
+    "test:e2e:ui": "playwright test -c playwright.config.ts --ui",
+    "test:e2e:report": "playwright show-report playwright-report-e2e",
+    "test:bdd": "bddgen -c playwright.bdd.config.ts && playwright test -c playwright.bdd.config.ts",
+    "test:bdd:headed": "bddgen -c playwright.bdd.config.ts && playwright test -c playwright.bdd.config.ts --headed",
+    "test:bdd:ui": "bddgen -c playwright.bdd.config.ts && playwright test -c playwright.bdd.config.ts --ui",
+    "test:bdd:report": "playwright show-report playwright-report-bdd"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.2",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "playwright-bdd": "^9.0.0",
+    "typescript": "^6.0.3"
+  }
+}
